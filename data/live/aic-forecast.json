@@ -2,12 +2,12 @@
   "status": "ready",
   "provider": "AIC",
   "dataset": "Pronóstico para El Chañar",
-  "retrievedAt": "2026-12-03T11:49:33.151996+00:00",
+  "retrievedAt": "2026-12-04T16:14:24.460525+00:00",
   "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
   "place": "El Chañar",
   "forecast": [
     {
-      "day": "jueves 03",
+      "day": "viernes 04",
       "periods": [
         {
           "label": "día",
@@ -16,14 +16,14 @@
           "gust": null,
           "direction": "NE NE",
           "pressure": null,
-          "sky": "Despejado Despejado"
+          "sky": "Mayormente Despejado Posibles Tormentas"
         },
         {
           "label": "noche",
           "temperature": null,
           "wind": null,
           "gust": null,
-          "direction": "NE",
+          "direction": "O",
           "pressure": null,
           "sky": "Posibles Tormentas"
         }
