@@ -2,7 +2,7 @@
   "status": "ready",
   "provider": "AIC",
   "dataset": "Pronóstico para El Chañar",
-  "retrievedAt": "2026-12-07T10:03:13.484820+00:00",
+  "retrievedAt": "2026-12-07T23:54:44.720778+00:00",
   "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
   "place": "El Chañar",
   "forecast": [
@@ -16,7 +16,7 @@
           "gust": null,
           "direction": "O SO",
           "pressure": null,
-          "sky": "Cubierto Mayormente Cubierto"
+          "sky": "Mayormente Cubierto Parcialmente Nublado"
         },
         {
           "label": "noche",
