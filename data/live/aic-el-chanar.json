@@ -3,7 +3,7 @@
   "source": "AIC",
   "dataset": "Estaciones · Compensador El Chañar",
   "target": "San Patricio del Chañar",
-  "retrievedAt": "2026-12-13T00:43:13.153076+00:00",
+  "retrievedAt": "2026-12-13T13:58:57.676683+00:00",
   "station": {
     "name": "COMPENSADOR EL CHANAR",
     "latitude": -38.599587,
@@ -13,7 +13,7 @@
     "riverLevel": "",
     "dailyMeanFlow": ""
   },
-  "updatedAt": "12/12/2026",
+  "updatedAt": "13/12/2026",
   "quality": {
     "riverLevel": "observed",
     "dailyMeanFlow": "observed"
