@@ -2,19 +2,19 @@
   "status": "ready",
   "provider": "AIC",
   "dataset": "Pronóstico para El Chañar",
-  "retrievedAt": "2026-12-18T07:29:12.082832+00:00",
+  "retrievedAt": "2026-12-18T14:13:50.281966+00:00",
   "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
   "place": "El Chañar",
   "forecast": [
     {
-      "day": "jueves 17",
+      "day": "viernes 18",
       "periods": [
         {
           "label": "día",
           "temperature": null,
           "wind": null,
           "gust": null,
-          "direction": "SO SO",
+          "direction": "O SO",
           "pressure": null,
           "sky": "Posibles Tormentas Inestable"
         },
@@ -25,7 +25,7 @@
           "gust": null,
           "direction": "O",
           "pressure": null,
-          "sky": ""
+          "sky": "Parcialmente Nublado"
         }
       ]
     }
