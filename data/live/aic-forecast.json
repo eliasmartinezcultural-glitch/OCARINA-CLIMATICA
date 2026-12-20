@@ -2,30 +2,30 @@
   "status": "ready",
   "provider": "AIC",
   "dataset": "Pronóstico para El Chañar",
-  "retrievedAt": "2026-12-20T08:50:44.393949+00:00",
+  "retrievedAt": "2026-12-20T14:56:46.682178+00:00",
   "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
   "place": "El Chañar",
   "forecast": [
     {
-      "day": "sábado 19",
+      "day": "domingo 20",
       "periods": [
         {
           "label": "día",
           "temperature": null,
           "wind": null,
           "gust": null,
-          "direction": "SO SO",
+          "direction": "SO NO",
           "pressure": null,
-          "sky": "Inestable Parcialmente Nublado"
+          "sky": "Cubierto Cubierto"
         },
         {
           "label": "noche",
           "temperature": null,
           "wind": null,
           "gust": null,
-          "direction": "S",
+          "direction": "O",
           "pressure": null,
-          "sky": "Cubierto"
+          "sky": "Inestable"
         }
       ]
     }
