@@ -4,7 +4,7 @@
   "sourceUrl": "https://w2b.smn.gov.ar/oapi/collections",
   "dataset": "Observaciones sinópticas y automáticas de superficie",
   "target": "Entorno regional de San Patricio del Chañar",
-  "retrievedAt": "2026-12-19T20:41:10.344690+00:00",
+  "retrievedAt": "2026-12-20T02:44:21.494017+00:00",
   "status": "ready",
   "measurementType": "station-observation",
   "referencePoint": {
@@ -14,76 +14,76 @@
   },
   "selected": {
     "stationId": "0-20000-0-87715",
-    "reportId": "0-20000-0-87715-202612192000",
-    "observedAt": "2026-12-19T20:00:00Z",
+    "reportId": "0-20000-0-87715-202612200200",
+    "observedAt": "2026-12-20T02:00:00Z",
     "distanceKm": 39.0,
     "latitude": -38.95194,
     "longitude": -68.13667,
     "variables": {
       "non_coordinate_pressure": {
-        "value": 974.8,
+        "value": 979.4,
         "units": "hPa",
-        "phenomenonTime": "2026-12-19T20:00:00Z",
+        "phenomenonTime": "2026-12-20T02:00:00Z",
         "description": null
       },
       "pressure_reduced_to_mean_sea_level": {
-        "value": 1005.7,
+        "value": 1010.4,
         "units": "hPa",
-        "phenomenonTime": "2026-12-19T20:00:00Z",
+        "phenomenonTime": "2026-12-20T02:00:00Z",
         "description": null
       },
       "3hour_pressure_change": {
-        "value": -2.8,
+        "value": 3.6,
         "units": "hPa",
-        "phenomenonTime": "2026-12-19T20:00:00Z",
+        "phenomenonTime": "2026-12-20T02:00:00Z",
         "description": null
       },
       "air_temperature": {
-        "value": 29.0,
+        "value": 22.7,
         "units": "Celsius",
-        "phenomenonTime": "2026-12-19T20:00:00Z",
+        "phenomenonTime": "2026-12-20T02:00:00Z",
         "description": null
       },
       "dewpoint_temperature": {
-        "value": 7.4,
+        "value": 6.2,
         "units": "Celsius",
-        "phenomenonTime": "2026-12-19T20:00:00Z",
+        "phenomenonTime": "2026-12-20T02:00:00Z",
         "description": null
       },
       "horizontal_visibility": {
         "value": 15000.0,
         "units": "m",
-        "phenomenonTime": "2026-12-19T20:00:00Z",
+        "phenomenonTime": "2026-12-20T02:00:00Z",
         "description": null
       },
       "cloud_cover_total": {
         "value": 13.0,
         "units": "%",
-        "phenomenonTime": "2026-12-19T20:00:00Z",
+        "phenomenonTime": "2026-12-20T02:00:00Z",
         "description": null
       },
       "height_of_base_of_cloud": {
         "value": 2400.0,
         "units": "m",
-        "phenomenonTime": "2026-12-19T20:00:00Z",
+        "phenomenonTime": "2026-12-20T02:00:00Z",
         "description": null
       },
       "true_direction_from_which_aphenomenon_or_clouds_are_moving_or_in_which_they_are_observed": {
         "value": 0.0,
         "units": "deg",
-        "phenomenonTime": "2026-12-19T20:00:00Z",
+        "phenomenonTime": "2026-12-20T02:00:00Z",
         "description": null
       },
       "wind_direction": {
-        "value": 110.0,
+        "value": 230.0,
         "units": "deg",
-        "phenomenonTime": "2026-12-19T19:50:00Z/2026-12-19T20:00:00Z",
+        "phenomenonTime": "2026-12-20T01:50:00Z/2026-12-20T02:00:00Z",
         "description": null
       },
       "wind_speed": {
         "value": 1.5,
         "units": "m/s",
-        "phenomenonTime": "2026-12-19T19:50:00Z/2026-12-19T20:00:00Z",
+        "phenomenonTime": "2026-12-20T01:50:00Z/2026-12-20T02:00:00Z",
         "description": null
       }
     },
@@ -92,9 +92,427 @@
     ],
     "stationName": "NEUQUEN AERO"
   },
-  "temperature": 29.0,
-  "ageMinutes": 41,
+  "temperature": 22.7,
+  "ageMinutes": 44,
   "nearbyReports": [
+    {
+      "stationId": "0-20000-0-87715",
+      "reportId": "0-20000-0-87715-202612200200",
+      "observedAt": "2026-12-20T02:00:00Z",
+      "distanceKm": 39.0,
+      "latitude": -38.95194,
+      "longitude": -68.13667,
+      "variables": {
+        "non_coordinate_pressure": {
+          "value": 979.4,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-20T02:00:00Z",
+          "description": null
+        },
+        "pressure_reduced_to_mean_sea_level": {
+          "value": 1010.4,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-20T02:00:00Z",
+          "description": null
+        },
+        "3hour_pressure_change": {
+          "value": 3.6,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-20T02:00:00Z",
+          "description": null
+        },
+        "air_temperature": {
+          "value": 22.7,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-20T02:00:00Z",
+          "description": null
+        },
+        "dewpoint_temperature": {
+          "value": 6.2,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-20T02:00:00Z",
+          "description": null
+        },
+        "horizontal_visibility": {
+          "value": 15000.0,
+          "units": "m",
+          "phenomenonTime": "2026-12-20T02:00:00Z",
+          "description": null
+        },
+        "cloud_cover_total": {
+          "value": 13.0,
+          "units": "%",
+          "phenomenonTime": "2026-12-20T02:00:00Z",
+          "description": null
+        },
+        "height_of_base_of_cloud": {
+          "value": 2400.0,
+          "units": "m",
+          "phenomenonTime": "2026-12-20T02:00:00Z",
+          "description": null
+        },
+        "true_direction_from_which_aphenomenon_or_clouds_are_moving_or_in_which_they_are_observed": {
+          "value": 0.0,
+          "units": "deg",
+          "phenomenonTime": "2026-12-20T02:00:00Z",
+          "description": null
+        },
+        "wind_direction": {
+          "value": 230.0,
+          "units": "deg",
+          "phenomenonTime": "2026-12-20T01:50:00Z/2026-12-20T02:00:00Z",
+          "description": null
+        },
+        "wind_speed": {
+          "value": 1.5,
+          "units": "m/s",
+          "phenomenonTime": "2026-12-20T01:50:00Z/2026-12-20T02:00:00Z",
+          "description": null
+        }
+      },
+      "sourceCollections": [
+        "https://w2b.smn.gov.ar/oapi/collections/urn%3Awmo%3Amd%3Aar-smn%3Aslt0ci/items"
+      ],
+      "stationName": "NEUQUEN AERO"
+    },
+    {
+      "stationId": "0-20000-0-87715",
+      "reportId": "0-20000-0-87715-202612200100",
+      "observedAt": "2026-12-20T01:00:00Z",
+      "distanceKm": 39.0,
+      "latitude": -38.95194,
+      "longitude": -68.13667,
+      "variables": {
+        "non_coordinate_pressure": {
+          "value": 978.2,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-20T01:00:00Z",
+          "description": null
+        },
+        "pressure_reduced_to_mean_sea_level": {
+          "value": 1009.2,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-20T01:00:00Z",
+          "description": null
+        },
+        "3hour_pressure_change": {
+          "value": 3.3,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-20T01:00:00Z",
+          "description": null
+        },
+        "air_temperature": {
+          "value": 24.0,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-20T01:00:00Z",
+          "description": null
+        },
+        "dewpoint_temperature": {
+          "value": 4.2,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-20T01:00:00Z",
+          "description": null
+        },
+        "horizontal_visibility": {
+          "value": 15000.0,
+          "units": "m",
+          "phenomenonTime": "2026-12-20T01:00:00Z",
+          "description": null
+        },
+        "cloud_cover_total": {
+          "value": 13.0,
+          "units": "%",
+          "phenomenonTime": "2026-12-20T01:00:00Z",
+          "description": null
+        },
+        "height_of_base_of_cloud": {
+          "value": 2400.0,
+          "units": "m",
+          "phenomenonTime": "2026-12-20T01:00:00Z",
+          "description": null
+        },
+        "true_direction_from_which_aphenomenon_or_clouds_are_moving_or_in_which_they_are_observed": {
+          "value": 0.0,
+          "units": "deg",
+          "phenomenonTime": "2026-12-20T01:00:00Z",
+          "description": null
+        },
+        "wind_direction": {
+          "value": 230.0,
+          "units": "deg",
+          "phenomenonTime": "2026-12-20T00:50:00Z/2026-12-20T01:00:00Z",
+          "description": null
+        },
+        "wind_speed": {
+          "value": 4.1000000000000005,
+          "units": "m/s",
+          "phenomenonTime": "2026-12-20T00:50:00Z/2026-12-20T01:00:00Z",
+          "description": null
+        }
+      },
+      "sourceCollections": [
+        "https://w2b.smn.gov.ar/oapi/collections/urn%3Awmo%3Amd%3Aar-smn%3Aslt0ci/items"
+      ],
+      "stationName": "NEUQUEN AERO"
+    },
+    {
+      "stationId": "0-20000-0-87715",
+      "reportId": "0-20000-0-87715-202612200000",
+      "observedAt": "2026-12-20T00:00:00Z",
+      "distanceKm": 39.0,
+      "latitude": -38.95194,
+      "longitude": -68.13667,
+      "variables": {
+        "non_coordinate_pressure": {
+          "value": 977.0,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "pressure_reduced_to_mean_sea_level": {
+          "value": 1008.1,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "3hour_pressure_change": {
+          "value": 2.5,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "air_temperature": {
+          "value": 25.4,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "dewpoint_temperature": {
+          "value": 2.2,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "horizontal_visibility": {
+          "value": 15000.0,
+          "units": "m",
+          "phenomenonTime": "2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "cloud_cover_total": {
+          "value": 13.0,
+          "units": "%",
+          "phenomenonTime": "2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "height_of_base_of_cloud": {
+          "value": 2400.0,
+          "units": "m",
+          "phenomenonTime": "2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "true_direction_from_which_aphenomenon_or_clouds_are_moving_or_in_which_they_are_observed": {
+          "value": 0.0,
+          "units": "deg",
+          "phenomenonTime": "2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "total_precipitation_or_total_water_equivalent": {
+          "value": 0.0,
+          "units": "kg m-2",
+          "phenomenonTime": "2026-12-19T18:00:00Z/2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "maximum_temperature_at_height_and_over_period_specified": {
+          "value": 30.4,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-19T12:00:00Z/2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "minimum_temperature_at_height_and_over_period_specified": {
+          "value": 19.2,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-19T12:00:00Z/2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "wind_direction": {
+          "value": 230.0,
+          "units": "deg",
+          "phenomenonTime": "2026-12-19T23:50:00Z/2026-12-20T00:00:00Z",
+          "description": null
+        },
+        "wind_speed": {
+          "value": 5.1000000000000005,
+          "units": "m/s",
+          "phenomenonTime": "2026-12-19T23:50:00Z/2026-12-20T00:00:00Z",
+          "description": null
+        }
+      },
+      "sourceCollections": [
+        "https://w2b.smn.gov.ar/oapi/collections/urn%3Awmo%3Amd%3Aar-smn%3Aslt0ci/items"
+      ],
+      "stationName": "NEUQUEN AERO"
+    },
+    {
+      "stationId": "0-20000-0-87715",
+      "reportId": "0-20000-0-87715-202612192300",
+      "observedAt": "2026-12-19T23:00:00Z",
+      "distanceKm": 39.0,
+      "latitude": -38.95194,
+      "longitude": -68.13667,
+      "variables": {
+        "air_temperature": {
+          "value": 27.5,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-19T23:00:00Z",
+          "description": null
+        },
+        "dewpoint_temperature": {
+          "value": 2.9,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-19T23:00:00Z",
+          "description": null
+        },
+        "horizontal_visibility": {
+          "value": 15000.0,
+          "units": "m",
+          "phenomenonTime": "2026-12-19T23:00:00Z",
+          "description": null
+        },
+        "cloud_cover_total": {
+          "value": 13.0,
+          "units": "%",
+          "phenomenonTime": "2026-12-19T23:00:00Z",
+          "description": null
+        },
+        "height_of_base_of_cloud": {
+          "value": 2400.0,
+          "units": "m",
+          "phenomenonTime": "2026-12-19T23:00:00Z",
+          "description": null
+        },
+        "true_direction_from_which_aphenomenon_or_clouds_are_moving_or_in_which_they_are_observed": {
+          "value": 0.0,
+          "units": "deg",
+          "phenomenonTime": "2026-12-19T23:00:00Z",
+          "description": null
+        },
+        "wind_direction": {
+          "value": 230.0,
+          "units": "deg",
+          "phenomenonTime": "2026-12-19T22:50:00Z/2026-12-19T23:00:00Z",
+          "description": null
+        },
+        "wind_speed": {
+          "value": 5.1000000000000005,
+          "units": "m/s",
+          "phenomenonTime": "2026-12-19T22:50:00Z/2026-12-19T23:00:00Z",
+          "description": null
+        },
+        "non_coordinate_pressure": {
+          "value": 975.8,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-19T23:00:00Z",
+          "description": null
+        },
+        "pressure_reduced_to_mean_sea_level": {
+          "value": 1006.7,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-19T23:00:00Z",
+          "description": null
+        },
+        "3hour_pressure_change": {
+          "value": 1.1,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-19T23:00:00Z",
+          "description": null
+        }
+      },
+      "sourceCollections": [
+        "https://w2b.smn.gov.ar/oapi/collections/urn%3Awmo%3Amd%3Aar-smn%3Aslt0ci/items"
+      ],
+      "stationName": "NEUQUEN AERO"
+    },
+    {
+      "stationId": "0-20000-0-87715",
+      "reportId": "0-20000-0-87715-202612192100",
+      "observedAt": "2026-12-19T21:00:00Z",
+      "distanceKm": 39.0,
+      "latitude": -38.95194,
+      "longitude": -68.13667,
+      "variables": {
+        "non_coordinate_pressure": {
+          "value": 974.5,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-19T21:00:00Z",
+          "description": null
+        },
+        "pressure_reduced_to_mean_sea_level": {
+          "value": 1005.3,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-19T21:00:00Z",
+          "description": null
+        },
+        "3hour_pressure_change": {
+          "value": -2.0,
+          "units": "hPa",
+          "phenomenonTime": "2026-12-19T21:00:00Z",
+          "description": null
+        },
+        "air_temperature": {
+          "value": 29.5,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-19T21:00:00Z",
+          "description": null
+        },
+        "dewpoint_temperature": {
+          "value": 5.0,
+          "units": "Celsius",
+          "phenomenonTime": "2026-12-19T21:00:00Z",
+          "description": null
+        },
+        "horizontal_visibility": {
+          "value": 15000.0,
+          "units": "m",
+          "phenomenonTime": "2026-12-19T21:00:00Z",
+          "description": null
+        },
+        "cloud_cover_total": {
+          "value": 25.0,
+          "units": "%",
+          "phenomenonTime": "2026-12-19T21:00:00Z",
+          "description": null
+        },
+        "height_of_base_of_cloud": {
+          "value": 2400.0,
+          "units": "m",
+          "phenomenonTime": "2026-12-19T21:00:00Z",
+          "description": null
+        },
+        "true_direction_from_which_aphenomenon_or_clouds_are_moving_or_in_which_they_are_observed": {
+          "value": 0.0,
+          "units": "deg",
+          "phenomenonTime": "2026-12-19T21:00:00Z",
+          "description": null
+        },
+        "wind_direction": {
+          "value": 290.0,
+          "units": "deg",
+          "phenomenonTime": "2026-12-19T20:50:00Z/2026-12-19T21:00:00Z",
+          "description": null
+        },
+        "wind_speed": {
+          "value": 4.1000000000000005,
+          "units": "m/s",
+          "phenomenonTime": "2026-12-19T20:50:00Z/2026-12-19T21:00:00Z",
+          "description": null
+        }
+      },
+      "sourceCollections": [
+        "https://w2b.smn.gov.ar/oapi/collections/urn%3Awmo%3Amd%3Aar-smn%3Aslt0ci/items"
+      ],
+      "stationName": "NEUQUEN AERO"
+    },
     {
       "stationId": "0-20000-0-87715",
       "reportId": "0-20000-0-87715-202612192000",
@@ -2093,376 +2511,6 @@
           "value": 2.1,
           "units": "m/s",
           "phenomenonTime": "2026-12-18T15:50:00Z/2026-12-18T16:00:00Z",
-          "description": null
-        }
-      },
-      "sourceCollections": [
-        "https://w2b.smn.gov.ar/oapi/collections/urn%3Awmo%3Amd%3Aar-smn%3Aslt0ci/items"
-      ],
-      "stationName": "NEUQUEN AERO"
-    },
-    {
-      "stationId": "0-20000-0-87715",
-      "reportId": "0-20000-0-87715-202612181400",
-      "observedAt": "2026-12-18T14:00:00Z",
-      "distanceKm": 39.0,
-      "latitude": -38.95194,
-      "longitude": -68.13667,
-      "variables": {
-        "non_coordinate_pressure": {
-          "value": 979.4,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T14:00:00Z",
-          "description": null
-        },
-        "pressure_reduced_to_mean_sea_level": {
-          "value": 1010.4,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T14:00:00Z",
-          "description": null
-        },
-        "3hour_pressure_change": {
-          "value": 0.0,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T14:00:00Z",
-          "description": null
-        },
-        "air_temperature": {
-          "value": 23.8,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T14:00:00Z",
-          "description": null
-        },
-        "dewpoint_temperature": {
-          "value": 4.8,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T14:00:00Z",
-          "description": null
-        },
-        "horizontal_visibility": {
-          "value": 15000.0,
-          "units": "m",
-          "phenomenonTime": "2026-12-18T14:00:00Z",
-          "description": null
-        },
-        "cloud_cover_total": {
-          "value": 0.0,
-          "units": "%",
-          "phenomenonTime": "2026-12-18T14:00:00Z",
-          "description": null
-        },
-        "wind_direction": {
-          "value": 250.0,
-          "units": "deg",
-          "phenomenonTime": "2026-12-18T13:50:00Z/2026-12-18T14:00:00Z",
-          "description": null
-        },
-        "wind_speed": {
-          "value": 4.1000000000000005,
-          "units": "m/s",
-          "phenomenonTime": "2026-12-18T13:50:00Z/2026-12-18T14:00:00Z",
-          "description": null
-        }
-      },
-      "sourceCollections": [
-        "https://w2b.smn.gov.ar/oapi/collections/urn%3Awmo%3Amd%3Aar-smn%3Aslt0ci/items"
-      ],
-      "stationName": "NEUQUEN AERO"
-    },
-    {
-      "stationId": "0-20000-0-87715",
-      "reportId": "0-20000-0-87715-202612181300",
-      "observedAt": "2026-12-18T13:00:00Z",
-      "distanceKm": 39.0,
-      "latitude": -38.95194,
-      "longitude": -68.13667,
-      "variables": {
-        "non_coordinate_pressure": {
-          "value": 979.3,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T13:00:00Z",
-          "description": null
-        },
-        "pressure_reduced_to_mean_sea_level": {
-          "value": 1010.3,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T13:00:00Z",
-          "description": null
-        },
-        "3hour_pressure_change": {
-          "value": 0.3,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T13:00:00Z",
-          "description": null
-        },
-        "air_temperature": {
-          "value": 22.2,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T13:00:00Z",
-          "description": null
-        },
-        "dewpoint_temperature": {
-          "value": 7.3,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T13:00:00Z",
-          "description": null
-        },
-        "horizontal_visibility": {
-          "value": 15000.0,
-          "units": "m",
-          "phenomenonTime": "2026-12-18T13:00:00Z",
-          "description": null
-        },
-        "cloud_cover_total": {
-          "value": 0.0,
-          "units": "%",
-          "phenomenonTime": "2026-12-18T13:00:00Z",
-          "description": null
-        },
-        "wind_direction": {
-          "value": 230.0,
-          "units": "deg",
-          "phenomenonTime": "2026-12-18T12:50:00Z/2026-12-18T13:00:00Z",
-          "description": null
-        },
-        "wind_speed": {
-          "value": 2.6,
-          "units": "m/s",
-          "phenomenonTime": "2026-12-18T12:50:00Z/2026-12-18T13:00:00Z",
-          "description": null
-        }
-      },
-      "sourceCollections": [
-        "https://w2b.smn.gov.ar/oapi/collections/urn%3Awmo%3Amd%3Aar-smn%3Aslt0ci/items"
-      ],
-      "stationName": "NEUQUEN AERO"
-    },
-    {
-      "stationId": "0-20000-0-87715",
-      "reportId": "0-20000-0-87715-202612181200",
-      "observedAt": "2026-12-18T12:00:00Z",
-      "distanceKm": 39.0,
-      "latitude": -38.95194,
-      "longitude": -68.13667,
-      "variables": {
-        "total_snow_depth": {
-          "value": 0.0,
-          "units": "m",
-          "phenomenonTime": "2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "ground_minimum_temperature_past12hours": {
-          "value": 7.0,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "total_precipitation_or_total_water_equivalent": {
-          "value": 0.4,
-          "units": "kg m-2",
-          "phenomenonTime": "2026-12-17T12:00:00Z/2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "maximum_temperature_at_height_and_over_period_specified": {
-          "value": 24.2,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T00:00:00Z/2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "minimum_temperature_at_height_and_over_period_specified": {
-          "value": 12.0,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T00:00:00Z/2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "wind_direction": {
-          "value": 230.0,
-          "units": "deg",
-          "phenomenonTime": "2026-12-18T11:50:00Z/2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "wind_speed": {
-          "value": 4.1000000000000005,
-          "units": "m/s",
-          "phenomenonTime": "2026-12-18T11:50:00Z/2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "3hour_pressure_change": {
-          "value": 0.7,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "air_temperature": {
-          "value": 20.0,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "dewpoint_temperature": {
-          "value": 7.7,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "horizontal_visibility": {
-          "value": 15000.0,
-          "units": "m",
-          "phenomenonTime": "2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "cloud_cover_total": {
-          "value": 0.0,
-          "units": "%",
-          "phenomenonTime": "2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "non_coordinate_pressure": {
-          "value": 979.2,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T12:00:00Z",
-          "description": null
-        },
-        "pressure_reduced_to_mean_sea_level": {
-          "value": 1010.3,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T12:00:00Z",
-          "description": null
-        }
-      },
-      "sourceCollections": [
-        "https://w2b.smn.gov.ar/oapi/collections/urn%3Awmo%3Amd%3Aar-smn%3Aslt0ci/items"
-      ],
-      "stationName": "NEUQUEN AERO"
-    },
-    {
-      "stationId": "0-20000-0-87715",
-      "reportId": "0-20000-0-87715-202612181100",
-      "observedAt": "2026-12-18T11:00:00Z",
-      "distanceKm": 39.0,
-      "latitude": -38.95194,
-      "longitude": -68.13667,
-      "variables": {
-        "wind_direction": {
-          "value": 250.0,
-          "units": "deg",
-          "phenomenonTime": "2026-12-18T10:50:00Z/2026-12-18T11:00:00Z",
-          "description": null
-        },
-        "wind_speed": {
-          "value": 2.6,
-          "units": "m/s",
-          "phenomenonTime": "2026-12-18T10:50:00Z/2026-12-18T11:00:00Z",
-          "description": null
-        },
-        "non_coordinate_pressure": {
-          "value": 979.4,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T11:00:00Z",
-          "description": null
-        },
-        "pressure_reduced_to_mean_sea_level": {
-          "value": 1010.7,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T11:00:00Z",
-          "description": null
-        },
-        "3hour_pressure_change": {
-          "value": 1.6,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T11:00:00Z",
-          "description": null
-        },
-        "air_temperature": {
-          "value": 17.6,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T11:00:00Z",
-          "description": null
-        },
-        "dewpoint_temperature": {
-          "value": 7.9,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T11:00:00Z",
-          "description": null
-        },
-        "horizontal_visibility": {
-          "value": 15000.0,
-          "units": "m",
-          "phenomenonTime": "2026-12-18T11:00:00Z",
-          "description": null
-        },
-        "cloud_cover_total": {
-          "value": 0.0,
-          "units": "%",
-          "phenomenonTime": "2026-12-18T11:00:00Z",
-          "description": null
-        }
-      },
-      "sourceCollections": [
-        "https://w2b.smn.gov.ar/oapi/collections/urn%3Awmo%3Amd%3Aar-smn%3Aslt0ci/items"
-      ],
-      "stationName": "NEUQUEN AERO"
-    },
-    {
-      "stationId": "0-20000-0-87715",
-      "reportId": "0-20000-0-87715-202612181000",
-      "observedAt": "2026-12-18T10:00:00Z",
-      "distanceKm": 39.0,
-      "latitude": -38.95194,
-      "longitude": -68.13667,
-      "variables": {
-        "non_coordinate_pressure": {
-          "value": 979.0,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T10:00:00Z",
-          "description": null
-        },
-        "pressure_reduced_to_mean_sea_level": {
-          "value": 1010.4,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T10:00:00Z",
-          "description": null
-        },
-        "3hour_pressure_change": {
-          "value": 1.5,
-          "units": "hPa",
-          "phenomenonTime": "2026-12-18T10:00:00Z",
-          "description": null
-        },
-        "air_temperature": {
-          "value": 14.0,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T10:00:00Z",
-          "description": null
-        },
-        "dewpoint_temperature": {
-          "value": 8.0,
-          "units": "Celsius",
-          "phenomenonTime": "2026-12-18T10:00:00Z",
-          "description": null
-        },
-        "horizontal_visibility": {
-          "value": 15000.0,
-          "units": "m",
-          "phenomenonTime": "2026-12-18T10:00:00Z",
-          "description": null
-        },
-        "cloud_cover_total": {
-          "value": 0.0,
-          "units": "%",
-          "phenomenonTime": "2026-12-18T10:00:00Z",
-          "description": null
-        },
-        "wind_direction": {
-          "value": 250.0,
-          "units": "deg",
-          "phenomenonTime": "2026-12-18T09:50:00Z/2026-12-18T10:00:00Z",
-          "description": null
-        },
-        "wind_speed": {
-          "value": 2.1,
-          "units": "m/s",
-          "phenomenonTime": "2026-12-18T09:50:00Z/2026-12-18T10:00:00Z",
           "description": null
         }
       },
