@@ -3,8 +3,8 @@
   "status": "ready",
   "source": "Open-Meteo",
   "sourceUrl": "https://open-meteo.com/en/docs",
-  "retrievedAt": "2026-12-20T14:56:31.493801+00:00",
-  "validTime": "2026-12-20T11:45",
+  "retrievedAt": "2026-12-20T18:58:45.915947+00:00",
+  "validTime": "2026-12-20T15:45",
   "location": {
     "name": "San Patricio del Chañar",
     "latitude": -38.625,
@@ -17,7 +17,7 @@
   "data": {
     "latitude": -38.629173,
     "longitude": -68.32654,
-    "generationtime_ms": 0.9481906890869141,
+    "generationtime_ms": 0.8966922760009766,
     "utc_offset_seconds": -10800,
     "timezone": "America/Argentina/Cordoba",
     "timezone_abbreviation": "GMT-3",
@@ -36,17 +36,17 @@
       "wind_gusts_10m": "km/h"
     },
     "current": {
-      "time": "2026-12-20T11:45",
+      "time": "2026-12-20T15:45",
       "interval": 900,
-      "temperature_2m": 24.3,
-      "relative_humidity_2m": 27,
-      "apparent_temperature": 24.5,
+      "temperature_2m": 28.7,
+      "relative_humidity_2m": 20,
+      "apparent_temperature": 26.4,
       "is_day": 1,
       "precipitation": 0.0,
-      "weather_code": 0,
-      "wind_speed_10m": 7.0,
-      "wind_direction_10m": 203,
-      "wind_gusts_10m": 25.2
+      "weather_code": 3,
+      "wind_speed_10m": 5.4,
+      "wind_direction_10m": 40,
+      "wind_gusts_10m": 17.6
     },
     "hourly_units": {
       "time": "iso8601",
