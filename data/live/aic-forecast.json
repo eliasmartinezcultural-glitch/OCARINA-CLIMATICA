@@ -2,7 +2,7 @@
   "status": "ready",
   "provider": "AIC",
   "dataset": "Pronóstico para El Chañar",
-  "retrievedAt": "2026-12-23T11:13:31.488454+00:00",
+  "retrievedAt": "2026-12-23T18:01:24.444424+00:00",
   "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
   "place": "El Chañar",
   "forecast": [
@@ -14,9 +14,9 @@
           "temperature": null,
           "wind": null,
           "gust": null,
-          "direction": "O O",
+          "direction": "SO O",
           "pressure": null,
-          "sky": "Posibles Tormentas Despejado"
+          "sky": "Parcialmente Nublado y Ventoso Mayormente Despejado"
         },
         {
           "label": "noche",
@@ -25,7 +25,7 @@
           "gust": null,
           "direction": "O",
           "pressure": null,
-          "sky": "Parcialmente Nublado"
+          "sky": "Inestable"
         }
       ]
     }
