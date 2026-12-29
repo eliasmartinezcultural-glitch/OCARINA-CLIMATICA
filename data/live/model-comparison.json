@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "Open-Meteo",
   "sourceUrl": "https://open-meteo.com/en/docs",
-  "retrievedAt": "2026-12-28T17:58:53.549144+00:00",
+  "retrievedAt": "2026-12-29T16:51:50.862064+00:00",
   "status": "ready",
   "target": "San Patricio del Chañar",
   "modelsRequested": [
@@ -17,543 +17,335 @@
   ],
   "hourlyConsensus": [
     {
-      "time": "2026-12-28T00:00",
-      "modelCount": 3,
-      "temperatureMin": 27.3,
-      "temperatureMax": 27.9,
-      "temperatureMean": 27.6,
-      "temperatureSpread": 0.6
-    },
-    {
-      "time": "2026-12-28T01:00",
-      "modelCount": 3,
-      "temperatureMin": 26.5,
-      "temperatureMax": 26.8,
-      "temperatureMean": 26.7,
-      "temperatureSpread": 0.3
-    },
-    {
-      "time": "2026-12-28T02:00",
-      "modelCount": 3,
-      "temperatureMin": 25.4,
-      "temperatureMax": 26.1,
-      "temperatureMean": 25.8,
-      "temperatureSpread": 0.7
-    },
-    {
-      "time": "2026-12-28T03:00",
-      "modelCount": 3,
-      "temperatureMin": 23.6,
-      "temperatureMax": 25.2,
-      "temperatureMean": 24.6,
-      "temperatureSpread": 1.6
-    },
-    {
-      "time": "2026-12-28T04:00",
-      "modelCount": 3,
-      "temperatureMin": 21.8,
-      "temperatureMax": 24.1,
-      "temperatureMean": 23.3,
-      "temperatureSpread": 2.3
-    },
-    {
-      "time": "2026-12-28T05:00",
-      "modelCount": 3,
-      "temperatureMin": 21.1,
-      "temperatureMax": 23.3,
-      "temperatureMean": 22.5,
-      "temperatureSpread": 2.2
-    },
-    {
-      "time": "2026-12-28T06:00",
-      "modelCount": 3,
-      "temperatureMin": 22.8,
-      "temperatureMax": 23.5,
-      "temperatureMean": 23.1,
-      "temperatureSpread": 0.7
-    },
-    {
-      "time": "2026-12-28T07:00",
-      "modelCount": 3,
-      "temperatureMin": 23.0,
-      "temperatureMax": 23.9,
-      "temperatureMean": 23.4,
-      "temperatureSpread": 0.9
-    },
-    {
-      "time": "2026-12-28T08:00",
-      "modelCount": 3,
-      "temperatureMin": 24.0,
-      "temperatureMax": 25.5,
-      "temperatureMean": 24.8,
-      "temperatureSpread": 1.5
-    },
-    {
-      "time": "2026-12-28T09:00",
-      "modelCount": 3,
-      "temperatureMin": 26.2,
-      "temperatureMax": 28.3,
-      "temperatureMean": 27.3,
-      "temperatureSpread": 2.1
-    },
-    {
-      "time": "2026-12-28T10:00",
-      "modelCount": 3,
-      "temperatureMin": 28.3,
-      "temperatureMax": 29.9,
-      "temperatureMean": 29.0,
-      "temperatureSpread": 1.6
-    },
-    {
-      "time": "2026-12-28T11:00",
-      "modelCount": 3,
-      "temperatureMin": 30.2,
-      "temperatureMax": 31.1,
-      "temperatureMean": 30.7,
-      "temperatureSpread": 0.9
-    },
-    {
-      "time": "2026-12-28T12:00",
-      "modelCount": 3,
-      "temperatureMin": 32.0,
-      "temperatureMax": 32.3,
-      "temperatureMean": 32.2,
-      "temperatureSpread": 0.3
-    },
-    {
-      "time": "2026-12-28T13:00",
-      "modelCount": 3,
-      "temperatureMin": 33.3,
-      "temperatureMax": 33.5,
-      "temperatureMean": 33.4,
-      "temperatureSpread": 0.2
-    },
-    {
-      "time": "2026-12-28T14:00",
-      "modelCount": 3,
-      "temperatureMin": 34.0,
-      "temperatureMax": 34.4,
-      "temperatureMean": 34.2,
-      "temperatureSpread": 0.4
-    },
-    {
-      "time": "2026-12-28T15:00",
-      "modelCount": 3,
-      "temperatureMin": 35.0,
-      "temperatureMax": 35.1,
-      "temperatureMean": 35.0,
-      "temperatureSpread": 0.1
-    },
-    {
-      "time": "2026-12-28T16:00",
-      "modelCount": 3,
-      "temperatureMin": 35.1,
-      "temperatureMax": 36.0,
-      "temperatureMean": 35.4,
-      "temperatureSpread": 0.9
-    },
-    {
-      "time": "2026-12-28T17:00",
-      "modelCount": 3,
-      "temperatureMin": 34.7,
-      "temperatureMax": 35.9,
-      "temperatureMean": 35.2,
-      "temperatureSpread": 1.2
-    },
-    {
-      "time": "2026-12-28T18:00",
-      "modelCount": 3,
-      "temperatureMin": 33.9,
-      "temperatureMax": 34.9,
-      "temperatureMean": 34.3,
-      "temperatureSpread": 1.0
-    },
-    {
-      "time": "2026-12-28T19:00",
-      "modelCount": 3,
-      "temperatureMin": 32.5,
-      "temperatureMax": 33.3,
-      "temperatureMean": 32.8,
-      "temperatureSpread": 0.8
-    },
-    {
-      "time": "2026-12-28T20:00",
-      "modelCount": 3,
-      "temperatureMin": 30.4,
-      "temperatureMax": 31.4,
-      "temperatureMean": 30.9,
-      "temperatureSpread": 1.0
-    },
-    {
-      "time": "2026-12-28T21:00",
-      "modelCount": 3,
-      "temperatureMin": 28.4,
-      "temperatureMax": 29.0,
-      "temperatureMean": 28.6,
-      "temperatureSpread": 0.6
-    },
-    {
-      "time": "2026-12-28T22:00",
-      "modelCount": 3,
-      "temperatureMin": 26.5,
-      "temperatureMax": 26.7,
-      "temperatureMean": 26.6,
-      "temperatureSpread": 0.2
-    },
-    {
-      "time": "2026-12-28T23:00",
-      "modelCount": 3,
-      "temperatureMin": 24.2,
-      "temperatureMax": 25.3,
-      "temperatureMean": 24.9,
-      "temperatureSpread": 1.1
-    },
-    {
       "time": "2026-12-29T00:00",
       "modelCount": 3,
-      "temperatureMin": 22.4,
-      "temperatureMax": 24.1,
-      "temperatureMean": 23.4,
-      "temperatureSpread": 1.7
+      "temperatureMin": 22.5,
+      "temperatureMax": 23.7,
+      "temperatureMean": 23.1,
+      "temperatureSpread": 1.2
     },
     {
       "time": "2026-12-29T01:00",
       "modelCount": 3,
-      "temperatureMin": 21.2,
-      "temperatureMax": 22.7,
-      "temperatureMean": 22.0,
-      "temperatureSpread": 1.5
+      "temperatureMin": 21.3,
+      "temperatureMax": 22.3,
+      "temperatureMean": 21.8,
+      "temperatureSpread": 1.0
     },
     {
       "time": "2026-12-29T02:00",
       "modelCount": 3,
-      "temperatureMin": 20.1,
-      "temperatureMax": 21.3,
-      "temperatureMean": 20.7,
-      "temperatureSpread": 1.2
+      "temperatureMin": 20.4,
+      "temperatureMax": 21.0,
+      "temperatureMean": 20.6,
+      "temperatureSpread": 0.6
     },
     {
       "time": "2026-12-29T03:00",
       "modelCount": 3,
       "temperatureMin": 19.3,
-      "temperatureMax": 20.6,
+      "temperatureMax": 20.0,
       "temperatureMean": 19.8,
-      "temperatureSpread": 1.3
+      "temperatureSpread": 0.7
     },
     {
       "time": "2026-12-29T04:00",
       "modelCount": 3,
-      "temperatureMin": 18.3,
-      "temperatureMax": 19.9,
-      "temperatureMean": 18.9,
-      "temperatureSpread": 1.6
+      "temperatureMin": 18.0,
+      "temperatureMax": 19.2,
+      "temperatureMean": 18.8,
+      "temperatureSpread": 1.2
     },
     {
       "time": "2026-12-29T05:00",
       "modelCount": 3,
-      "temperatureMin": 17.1,
-      "temperatureMax": 18.8,
-      "temperatureMean": 17.9,
-      "temperatureSpread": 1.7
+      "temperatureMin": 16.9,
+      "temperatureMax": 18.3,
+      "temperatureMean": 17.8,
+      "temperatureSpread": 1.4
     },
     {
       "time": "2026-12-29T06:00",
       "modelCount": 3,
-      "temperatureMin": 16.7,
-      "temperatureMax": 18.0,
-      "temperatureMean": 17.3,
-      "temperatureSpread": 1.3
+      "temperatureMin": 16.5,
+      "temperatureMax": 17.6,
+      "temperatureMean": 17.2,
+      "temperatureSpread": 1.1
     },
     {
       "time": "2026-12-29T07:00",
       "modelCount": 3,
-      "temperatureMin": 17.2,
-      "temperatureMax": 18.0,
-      "temperatureMean": 17.6,
-      "temperatureSpread": 0.8
+      "temperatureMin": 17.3,
+      "temperatureMax": 17.7,
+      "temperatureMean": 17.5,
+      "temperatureSpread": 0.4
     },
     {
       "time": "2026-12-29T08:00",
       "modelCount": 3,
-      "temperatureMin": 18.3,
-      "temperatureMax": 19.4,
+      "temperatureMin": 18.9,
+      "temperatureMax": 19.0,
       "temperatureMean": 18.9,
-      "temperatureSpread": 1.1
+      "temperatureSpread": 0.1
     },
     {
       "time": "2026-12-29T09:00",
       "modelCount": 3,
-      "temperatureMin": 20.0,
-      "temperatureMax": 21.4,
+      "temperatureMin": 20.4,
+      "temperatureMax": 20.9,
       "temperatureMean": 20.7,
-      "temperatureSpread": 1.4
+      "temperatureSpread": 0.5
     },
     {
       "time": "2026-12-29T10:00",
       "modelCount": 3,
-      "temperatureMin": 21.8,
-      "temperatureMax": 23.0,
+      "temperatureMin": 22.2,
+      "temperatureMax": 22.5,
       "temperatureMean": 22.4,
-      "temperatureSpread": 1.2
+      "temperatureSpread": 0.3
     },
     {
       "time": "2026-12-29T11:00",
       "modelCount": 3,
-      "temperatureMin": 23.7,
-      "temperatureMax": 25.6,
-      "temperatureMean": 24.6,
-      "temperatureSpread": 1.9
+      "temperatureMin": 24.0,
+      "temperatureMax": 24.6,
+      "temperatureMean": 24.4,
+      "temperatureSpread": 0.6
     },
     {
       "time": "2026-12-29T12:00",
       "modelCount": 3,
-      "temperatureMin": 25.5,
-      "temperatureMax": 28.2,
+      "temperatureMin": 25.8,
+      "temperatureMax": 27.9,
       "temperatureMean": 26.6,
-      "temperatureSpread": 2.7
+      "temperatureSpread": 2.1
     },
     {
       "time": "2026-12-29T13:00",
       "modelCount": 3,
-      "temperatureMin": 27.2,
-      "temperatureMax": 30.5,
-      "temperatureMean": 28.5,
-      "temperatureSpread": 3.3
+      "temperatureMin": 27.3,
+      "temperatureMax": 29.6,
+      "temperatureMean": 28.2,
+      "temperatureSpread": 2.3
     },
     {
       "time": "2026-12-29T14:00",
       "modelCount": 3,
-      "temperatureMin": 28.7,
-      "temperatureMax": 32.1,
-      "temperatureMean": 30.0,
-      "temperatureSpread": 3.4
+      "temperatureMin": 28.6,
+      "temperatureMax": 31.5,
+      "temperatureMean": 29.6,
+      "temperatureSpread": 2.9
     },
     {
       "time": "2026-12-29T15:00",
       "modelCount": 3,
-      "temperatureMin": 29.9,
-      "temperatureMax": 33.9,
-      "temperatureMean": 31.3,
-      "temperatureSpread": 4.0
+      "temperatureMin": 29.6,
+      "temperatureMax": 33.1,
+      "temperatureMean": 30.8,
+      "temperatureSpread": 3.5
     },
     {
       "time": "2026-12-29T16:00",
       "modelCount": 3,
-      "temperatureMin": 30.6,
-      "temperatureMax": 33.9,
-      "temperatureMean": 31.8,
-      "temperatureSpread": 3.3
+      "temperatureMin": 30.1,
+      "temperatureMax": 31.7,
+      "temperatureMean": 30.8,
+      "temperatureSpread": 1.6
     },
     {
       "time": "2026-12-29T17:00",
       "modelCount": 3,
-      "temperatureMin": 30.5,
-      "temperatureMax": 33.6,
-      "temperatureMean": 31.9,
-      "temperatureSpread": 3.1
+      "temperatureMin": 30.3,
+      "temperatureMax": 32.5,
+      "temperatureMean": 31.4,
+      "temperatureSpread": 2.2
     },
     {
       "time": "2026-12-29T18:00",
       "modelCount": 3,
-      "temperatureMin": 29.8,
-      "temperatureMax": 31.5,
-      "temperatureMean": 30.4,
-      "temperatureSpread": 1.7
+      "temperatureMin": 30.9,
+      "temperatureMax": 31.2,
+      "temperatureMean": 31.1,
+      "temperatureSpread": 0.3
     },
     {
       "time": "2026-12-29T19:00",
       "modelCount": 3,
-      "temperatureMin": 27.4,
-      "temperatureMax": 29.7,
-      "temperatureMean": 28.4,
-      "temperatureSpread": 2.3
+      "temperatureMin": 28.1,
+      "temperatureMax": 29.6,
+      "temperatureMean": 28.7,
+      "temperatureSpread": 1.5
     },
     {
       "time": "2026-12-29T20:00",
       "modelCount": 3,
-      "temperatureMin": 24.1,
+      "temperatureMin": 24.7,
       "temperatureMax": 27.7,
       "temperatureMean": 25.8,
-      "temperatureSpread": 3.6
+      "temperatureSpread": 3.0
     },
     {
       "time": "2026-12-29T21:00",
       "modelCount": 3,
-      "temperatureMin": 21.0,
-      "temperatureMax": 23.5,
-      "temperatureMean": 22.6,
-      "temperatureSpread": 2.5
+      "temperatureMin": 21.3,
+      "temperatureMax": 23.4,
+      "temperatureMean": 22.3,
+      "temperatureSpread": 2.1
     },
     {
       "time": "2026-12-29T22:00",
       "modelCount": 3,
-      "temperatureMin": 19.3,
-      "temperatureMax": 21.8,
-      "temperatureMean": 20.9,
+      "temperatureMin": 19.5,
+      "temperatureMax": 22.0,
+      "temperatureMean": 20.6,
       "temperatureSpread": 2.5
     },
     {
       "time": "2026-12-29T23:00",
       "modelCount": 3,
-      "temperatureMin": 18.1,
-      "temperatureMax": 20.4,
-      "temperatureMean": 19.5,
-      "temperatureSpread": 2.3
+      "temperatureMin": 18.3,
+      "temperatureMax": 20.3,
+      "temperatureMean": 19.3,
+      "temperatureSpread": 2.0
     },
     {
       "time": "2026-12-30T00:00",
       "modelCount": 3,
-      "temperatureMin": 17.2,
-      "temperatureMax": 19.1,
-      "temperatureMean": 18.4,
-      "temperatureSpread": 1.9
+      "temperatureMin": 17.4,
+      "temperatureMax": 18.9,
+      "temperatureMean": 18.2,
+      "temperatureSpread": 1.5
     },
     {
       "time": "2026-12-30T01:00",
       "modelCount": 3,
-      "temperatureMin": 16.5,
-      "temperatureMax": 17.7,
-      "temperatureMean": 17.3,
-      "temperatureSpread": 1.2
+      "temperatureMin": 16.6,
+      "temperatureMax": 17.2,
+      "temperatureMean": 17.0,
+      "temperatureSpread": 0.6
     },
     {
       "time": "2026-12-30T02:00",
       "modelCount": 3,
-      "temperatureMin": 15.9,
-      "temperatureMax": 16.8,
-      "temperatureMean": 16.2,
-      "temperatureSpread": 0.9
+      "temperatureMin": 16.1,
+      "temperatureMax": 17.1,
+      "temperatureMean": 16.5,
+      "temperatureSpread": 1.0
     },
     {
       "time": "2026-12-30T03:00",
       "modelCount": 3,
-      "temperatureMin": 15.4,
-      "temperatureMax": 16.1,
-      "temperatureMean": 15.6,
-      "temperatureSpread": 0.7
+      "temperatureMin": 15.6,
+      "temperatureMax": 15.7,
+      "temperatureMean": 15.7,
+      "temperatureSpread": 0.1
     },
     {
       "time": "2026-12-30T04:00",
       "modelCount": 3,
-      "temperatureMin": 14.9,
-      "temperatureMax": 15.2,
-      "temperatureMean": 15.0,
-      "temperatureSpread": 0.3
+      "temperatureMin": 14.8,
+      "temperatureMax": 15.3,
+      "temperatureMean": 15.1,
+      "temperatureSpread": 0.5
     },
     {
       "time": "2026-12-30T05:00",
       "modelCount": 3,
-      "temperatureMin": 14.3,
-      "temperatureMax": 14.4,
-      "temperatureMean": 14.3,
-      "temperatureSpread": 0.1
+      "temperatureMin": 14.1,
+      "temperatureMax": 14.8,
+      "temperatureMean": 14.5,
+      "temperatureSpread": 0.7
     },
     {
       "time": "2026-12-30T06:00",
       "modelCount": 3,
       "temperatureMin": 13.7,
-      "temperatureMax": 14.2,
-      "temperatureMean": 14.0,
-      "temperatureSpread": 0.5
+      "temperatureMax": 14.1,
+      "temperatureMean": 13.9,
+      "temperatureSpread": 0.4
     },
     {
       "time": "2026-12-30T07:00",
       "modelCount": 3,
-      "temperatureMin": 13.6,
-      "temperatureMax": 14.9,
-      "temperatureMean": 14.4,
-      "temperatureSpread": 1.3
+      "temperatureMin": 13.8,
+      "temperatureMax": 14.5,
+      "temperatureMean": 14.1,
+      "temperatureSpread": 0.7
     },
     {
       "time": "2026-12-30T08:00",
       "modelCount": 3,
       "temperatureMin": 14.6,
-      "temperatureMax": 16.0,
-      "temperatureMean": 15.5,
-      "temperatureSpread": 1.4
+      "temperatureMax": 15.7,
+      "temperatureMean": 15.1,
+      "temperatureSpread": 1.1
     },
     {
       "time": "2026-12-30T09:00",
       "modelCount": 3,
-      "temperatureMin": 15.9,
-      "temperatureMax": 17.3,
-      "temperatureMean": 16.8,
-      "temperatureSpread": 1.4
+      "temperatureMin": 15.8,
+      "temperatureMax": 17.0,
+      "temperatureMean": 16.4,
+      "temperatureSpread": 1.2
     },
     {
       "time": "2026-12-30T10:00",
       "modelCount": 3,
-      "temperatureMin": 17.4,
-      "temperatureMax": 18.7,
-      "temperatureMean": 18.1,
-      "temperatureSpread": 1.3
+      "temperatureMin": 17.3,
+      "temperatureMax": 18.4,
+      "temperatureMean": 17.8,
+      "temperatureSpread": 1.1
     },
     {
       "time": "2026-12-30T11:00",
       "modelCount": 3,
-      "temperatureMin": 18.9,
-      "temperatureMax": 20.1,
-      "temperatureMean": 19.4,
-      "temperatureSpread": 1.2
+      "temperatureMin": 18.8,
+      "temperatureMax": 19.9,
+      "temperatureMean": 19.2,
+      "temperatureSpread": 1.1
     },
     {
       "time": "2026-12-30T12:00",
       "modelCount": 3,
-      "temperatureMin": 20.3,
-      "temperatureMax": 21.4,
-      "temperatureMean": 20.7,
-      "temperatureSpread": 1.1
+      "temperatureMin": 19.8,
+      "temperatureMax": 21.3,
+      "temperatureMean": 20.5,
+      "temperatureSpread": 1.5
     },
     {
       "time": "2026-12-30T13:00",
       "modelCount": 3,
-      "temperatureMin": 21.4,
-      "temperatureMax": 22.6,
-      "temperatureMean": 22.0,
-      "temperatureSpread": 1.2
+      "temperatureMin": 20.8,
+      "temperatureMax": 22.5,
+      "temperatureMean": 21.7,
+      "temperatureSpread": 1.7
     },
     {
       "time": "2026-12-30T14:00",
       "modelCount": 3,
-      "temperatureMin": 22.8,
-      "temperatureMax": 23.7,
-      "temperatureMean": 23.3,
-      "temperatureSpread": 0.9
+      "temperatureMin": 22.0,
+      "temperatureMax": 23.6,
+      "temperatureMean": 22.9,
+      "temperatureSpread": 1.6
     },
     {
       "time": "2026-12-30T15:00",
       "modelCount": 3,
-      "temperatureMin": 23.8,
-      "temperatureMax": 24.6,
-      "temperatureMean": 24.3,
-      "temperatureSpread": 0.8
+      "temperatureMin": 22.8,
+      "temperatureMax": 24.5,
+      "temperatureMean": 23.8,
+      "temperatureSpread": 1.7
     },
     {
       "time": "2026-12-30T16:00",
       "modelCount": 3,
-      "temperatureMin": 24.6,
-      "temperatureMax": 25.2,
-      "temperatureMean": 25.0,
-      "temperatureSpread": 0.6
+      "temperatureMin": 23.8,
+      "temperatureMax": 25.1,
+      "temperatureMean": 24.5,
+      "temperatureSpread": 1.3
     },
     {
       "time": "2026-12-30T17:00",
-      "modelCount": 3,
-      "temperatureMin": 24.7,
-      "temperatureMax": 25.6,
-      "temperatureMean": 25.2,
-      "temperatureSpread": 0.9
-    },
-    {
-      "time": "2026-12-30T18:00",
-      "modelCount": 3,
-      "temperatureMin": 24.6,
-      "temperatureMax": 25.8,
-      "temperatureMean": 25.2,
-      "temperatureSpread": 1.2
-    },
-    {
-      "time": "2026-12-30T19:00",
       "modelCount": 3,
       "temperatureMin": 24.4,
       "temperatureMax": 25.5,
@@ -561,55 +353,263 @@
       "temperatureSpread": 1.1
     },
     {
+      "time": "2026-12-30T18:00",
+      "modelCount": 3,
+      "temperatureMin": 24.6,
+      "temperatureMax": 25.6,
+      "temperatureMean": 25.0,
+      "temperatureSpread": 1.0
+    },
+    {
+      "time": "2026-12-30T19:00",
+      "modelCount": 3,
+      "temperatureMin": 24.5,
+      "temperatureMax": 25.3,
+      "temperatureMean": 24.8,
+      "temperatureSpread": 0.8
+    },
+    {
       "time": "2026-12-30T20:00",
       "modelCount": 3,
-      "temperatureMin": 24.1,
-      "temperatureMax": 24.9,
-      "temperatureMean": 24.4,
+      "temperatureMin": 23.8,
+      "temperatureMax": 24.6,
+      "temperatureMean": 24.3,
       "temperatureSpread": 0.8
     },
     {
       "time": "2026-12-30T21:00",
       "modelCount": 3,
-      "temperatureMin": 21.6,
+      "temperatureMin": 22.3,
       "temperatureMax": 23.7,
       "temperatureMean": 22.9,
-      "temperatureSpread": 2.1
+      "temperatureSpread": 1.4
     },
     {
       "time": "2026-12-30T22:00",
       "modelCount": 3,
-      "temperatureMin": 20.6,
-      "temperatureMax": 22.3,
-      "temperatureMean": 21.2,
-      "temperatureSpread": 1.7
+      "temperatureMin": 20.9,
+      "temperatureMax": 22.5,
+      "temperatureMean": 21.7,
+      "temperatureSpread": 1.6
     },
     {
       "time": "2026-12-30T23:00",
       "modelCount": 3,
-      "temperatureMin": 19.0,
+      "temperatureMin": 20.4,
+      "temperatureMax": 21.0,
+      "temperatureMean": 20.8,
+      "temperatureSpread": 0.6
+    },
+    {
+      "time": "2026-12-31T00:00",
+      "modelCount": 3,
+      "temperatureMin": 17.5,
       "temperatureMax": 20.9,
-      "temperatureMean": 20.2,
+      "temperatureMean": 19.4,
+      "temperatureSpread": 3.4
+    },
+    {
+      "time": "2026-12-31T01:00",
+      "modelCount": 3,
+      "temperatureMin": 15.9,
+      "temperatureMax": 20.3,
+      "temperatureMean": 18.5,
+      "temperatureSpread": 4.4
+    },
+    {
+      "time": "2026-12-31T02:00",
+      "modelCount": 3,
+      "temperatureMin": 15.5,
+      "temperatureMax": 20.1,
+      "temperatureMean": 18.2,
+      "temperatureSpread": 4.6
+    },
+    {
+      "time": "2026-12-31T03:00",
+      "modelCount": 3,
+      "temperatureMin": 15.5,
+      "temperatureMax": 19.8,
+      "temperatureMean": 18.1,
+      "temperatureSpread": 4.3
+    },
+    {
+      "time": "2026-12-31T04:00",
+      "modelCount": 3,
+      "temperatureMin": 15.7,
+      "temperatureMax": 19.7,
+      "temperatureMean": 17.9,
+      "temperatureSpread": 4.0
+    },
+    {
+      "time": "2026-12-31T05:00",
+      "modelCount": 3,
+      "temperatureMin": 15.9,
+      "temperatureMax": 19.4,
+      "temperatureMean": 17.7,
+      "temperatureSpread": 3.5
+    },
+    {
+      "time": "2026-12-31T06:00",
+      "modelCount": 3,
+      "temperatureMin": 16.0,
+      "temperatureMax": 19.0,
+      "temperatureMean": 17.7,
+      "temperatureSpread": 3.0
+    },
+    {
+      "time": "2026-12-31T07:00",
+      "modelCount": 3,
+      "temperatureMin": 16.2,
+      "temperatureMax": 19.8,
+      "temperatureMean": 18.5,
+      "temperatureSpread": 3.6
+    },
+    {
+      "time": "2026-12-31T08:00",
+      "modelCount": 3,
+      "temperatureMin": 17.7,
+      "temperatureMax": 22.3,
+      "temperatureMean": 20.6,
+      "temperatureSpread": 4.6
+    },
+    {
+      "time": "2026-12-31T09:00",
+      "modelCount": 3,
+      "temperatureMin": 21.2,
+      "temperatureMax": 24.6,
+      "temperatureMean": 23.4,
+      "temperatureSpread": 3.4
+    },
+    {
+      "time": "2026-12-31T10:00",
+      "modelCount": 3,
+      "temperatureMin": 24.1,
+      "temperatureMax": 26.5,
+      "temperatureMean": 25.5,
+      "temperatureSpread": 2.4
+    },
+    {
+      "time": "2026-12-31T11:00",
+      "modelCount": 3,
+      "temperatureMin": 26.7,
+      "temperatureMax": 28.2,
+      "temperatureMean": 27.5,
+      "temperatureSpread": 1.5
+    },
+    {
+      "time": "2026-12-31T12:00",
+      "modelCount": 3,
+      "temperatureMin": 28.6,
+      "temperatureMax": 29.8,
+      "temperatureMean": 29.1,
+      "temperatureSpread": 1.2
+    },
+    {
+      "time": "2026-12-31T13:00",
+      "modelCount": 3,
+      "temperatureMin": 29.9,
+      "temperatureMax": 31.2,
+      "temperatureMean": 30.5,
+      "temperatureSpread": 1.3
+    },
+    {
+      "time": "2026-12-31T14:00",
+      "modelCount": 3,
+      "temperatureMin": 31.1,
+      "temperatureMax": 32.3,
+      "temperatureMean": 31.6,
+      "temperatureSpread": 1.2
+    },
+    {
+      "time": "2026-12-31T15:00",
+      "modelCount": 3,
+      "temperatureMin": 31.9,
+      "temperatureMax": 33.3,
+      "temperatureMean": 32.6,
+      "temperatureSpread": 1.4
+    },
+    {
+      "time": "2026-12-31T16:00",
+      "modelCount": 3,
+      "temperatureMin": 32.5,
+      "temperatureMax": 34.0,
+      "temperatureMean": 33.3,
+      "temperatureSpread": 1.5
+    },
+    {
+      "time": "2026-12-31T17:00",
+      "modelCount": 3,
+      "temperatureMin": 32.7,
+      "temperatureMax": 34.4,
+      "temperatureMean": 33.7,
+      "temperatureSpread": 1.7
+    },
+    {
+      "time": "2026-12-31T18:00",
+      "modelCount": 3,
+      "temperatureMin": 32.5,
+      "temperatureMax": 34.4,
+      "temperatureMean": 33.6,
       "temperatureSpread": 1.9
+    },
+    {
+      "time": "2026-12-31T19:00",
+      "modelCount": 3,
+      "temperatureMin": 31.9,
+      "temperatureMax": 33.7,
+      "temperatureMean": 33.1,
+      "temperatureSpread": 1.8
+    },
+    {
+      "time": "2026-12-31T20:00",
+      "modelCount": 3,
+      "temperatureMin": 31.0,
+      "temperatureMax": 32.8,
+      "temperatureMean": 32.1,
+      "temperatureSpread": 1.8
+    },
+    {
+      "time": "2026-12-31T21:00",
+      "modelCount": 3,
+      "temperatureMin": 28.3,
+      "temperatureMax": 31.4,
+      "temperatureMean": 29.8,
+      "temperatureSpread": 3.1
+    },
+    {
+      "time": "2026-12-31T22:00",
+      "modelCount": 3,
+      "temperatureMin": 26.0,
+      "temperatureMax": 30.0,
+      "temperatureMean": 28.2,
+      "temperatureSpread": 4.0
+    },
+    {
+      "time": "2026-12-31T23:00",
+      "modelCount": 3,
+      "temperatureMin": 24.6,
+      "temperatureMax": 28.5,
+      "temperatureMean": 26.8,
+      "temperatureSpread": 3.9
     }
   ],
   "note": "La dispersión entre modelos orienta la incertidumbre; no es una probabilidad calibrada ni una garantía.",
   "modelCount": 3,
   "daily": {
     "time": [
-      "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "temperature_2m_max_ecmwf_ifs025": [
-      35.6,
-      30.8,
-      25.4
+      31.9,
+      25.7,
+      34.3
     ],
     "temperature_2m_min_ecmwf_ifs025": [
-      21.9,
-      16.5,
-      13.8
+      16.4,
+      13.6,
+      17.8
     ],
     "precipitation_sum_ecmwf_ifs025": [
       0.0,
@@ -617,14 +617,14 @@
       0.0
     ],
     "temperature_2m_max_gfs_seamless": [
-      35.1,
-      34.0,
-      24.7
+      33.1,
+      24.6,
+      34.0
     ],
     "temperature_2m_min_gfs_seamless": [
-      23.2,
-      17.9,
-      14.1
+      17.2,
+      13.7,
+      19.0
     ],
     "precipitation_sum_gfs_seamless": [
       0.0,
@@ -632,14 +632,14 @@
       0.0
     ],
     "temperature_2m_max_icon_seamless": [
-      36.1,
-      31.7,
-      25.8
+      31.2,
+      25.1,
+      32.7
     ],
     "temperature_2m_min_icon_seamless": [
-      21.1,
-      17.1,
-      13.5
+      17.4,
+      13.8,
+      15.5
     ],
     "precipitation_sum_icon_seamless": [
       0.0,

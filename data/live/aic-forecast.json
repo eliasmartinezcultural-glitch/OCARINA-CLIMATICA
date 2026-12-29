@@ -2,12 +2,12 @@
   "status": "ready",
   "provider": "AIC",
   "dataset": "Pronóstico para El Chañar",
-  "retrievedAt": "2026-12-28T17:59:09.446375+00:00",
+  "retrievedAt": "2026-12-29T16:52:04.205519+00:00",
   "sourceUrl": "https://www.aic.gob.ar/sitio/home?a=1015&z=1967225803",
   "place": "El Chañar",
   "forecast": [
     {
-      "day": "lunes 28",
+      "day": "martes 29",
       "periods": [
         {
           "label": "día",
@@ -16,16 +16,16 @@
           "gust": null,
           "direction": "SO SO",
           "pressure": null,
-          "sky": "Despejado"
+          "sky": "Sol Radiante Despejado"
         },
         {
           "label": "noche",
           "temperature": null,
           "wind": null,
           "gust": null,
-          "direction": "SO",
+          "direction": "SE",
           "pressure": null,
-          "sky": "Sol Radiante"
+          "sky": "Despejado"
         }
       ]
     }
