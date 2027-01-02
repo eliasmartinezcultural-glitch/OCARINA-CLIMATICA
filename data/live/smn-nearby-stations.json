@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "ready",
   "source": "SMN OAPI Stations",
-  "retrievedAt": "2027-01-02T02:58:59.430638+00:00",
+  "retrievedAt": "2027-01-02T09:55:23.144470+00:00",
   "target": "San Patricio del Chañar",
   "referencePoint": {
     "latitude": -38.625,
